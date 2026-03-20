@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_5lP6Ruv9NMH" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Fire Extinguisher Inspection</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Fire_Extinguisher_Inspection_ORG">
+    <organization identifier="Fire_Extinguisher_Inspection_ORG">
+      <title>Fire Extinguisher Inspection</title>
+      <item identifier="Fire_Extinguisher_Inspection_SCO" isvisible="true" identifierref="__5lP6Ruv9NMH_RES">
+        <title>Fire Extinguisher Inspection</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__5lP6Ruv9NMH_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/6cDbM5Ogqbg.png" />
+      <file href="story_content/5jSa6W9wvHp_44100_48_0.mp3" />
+      <file href="story_content/video_6YZdMkmr7iO_5_48_960x540.mp4" />
+      <file href="mobile/poster_6f0AQgqGpaW_video_6YZdMkmr7iO_5_48_960x540.jpg" />
+      <file href="mobile/5kPfmrExQW8.png" />
+      <file href="mobile/6cDbM5Ogqbg_P_1194_0_853_1152.png" />
+      <file href="mobile/6ZdZe8WhR23.png" />
+      <file href="story_content/5Z62cKnqdRz_44100_48_0.mp3" />
+      <file href="story_content/video_6J5P3ItTPLd_5_48_266x390.mp4" />
+      <file href="mobile/poster_6eg9UhhgFjj_video_6J5P3ItTPLd_5_48_266x390.jpg" />
+      <file href="story_content/video_6QPCyoaeI93_5_48_300x440.mp4" />
+      <file href="mobile/poster_5V9NjC7Dy8d_video_6QPCyoaeI93_5_48_300x440.jpg" />
+      <file href="story_content/video_6pHxSBmxJoA_5_48_300x440.mp4" />
+      <file href="mobile/poster_658mxqKwMwh_video_6pHxSBmxJoA_5_48_300x440.jpg" />
+      <file href="mobile/6INipt9XRz3.png" />
+      <file href="mobile/6eBbTlBGzd7_P_704_0_648_2048.png" />
+      <file href="mobile/6RdKXQ46BE4.png" />
+      <file href="mobile/6P98Yth7CjE_P_462_0_808_2048.png" />
+      <file href="story_content/video_5oLryvMqwDx_5_48_300x440.mp4" />
+      <file href="mobile/poster_5yJfpXJgc30_video_5oLryvMqwDx_5_48_300x440.jpg" />
+      <file href="mobile/5gAUX0pybW7.png" />
+      <file href="mobile/6PP5PqMkdTF_P_245_0_1343_2048.png" />
+      <file href="mobile/6FSU1NpACLM_P_309_0_1529_2048.png" />
+      <file href="mobile/68igMMPJQT8.png" />
+      <file href="mobile/6ldzchflLJa.png" />
+      <file href="mobile/5kfffbevYy1.png" />
+      <file href="story_content/video_6ouBYtaLlPy_5_48_300x440.mp4" />
+      <file href="mobile/poster_5VfvBs5e466_video_6ouBYtaLlPy_5_48_300x440.jpg" />
+      <file href="story_content/video_5apoUs4aTYG_5_48_300x440.mp4" />
+      <file href="mobile/poster_6CjhQM4U6hx_video_5apoUs4aTYG_5_48_300x440.jpg" />
+      <file href="mobile/66UdaqGX9wg.png" />
+      <file href="mobile/65eJ08pCtxB_X.png" />
+      <file href="mobile/6b5YDXBM5MT.png" />
+      <file href="story_content/video_67V7KC7fyiz_5_48_300x440.mp4" />
+      <file href="mobile/poster_643fOALMy3A_video_67V7KC7fyiz_5_48_300x440.jpg" />
+      <file href="mobile/6WrOmnws9rH.png" />
+      <file href="mobile/5WJjAEezEcj.png" />
+      <file href="mobile/5b7kID5G1eM.png" />
+      <file href="mobile/5ocD60zdCYQ_P_-13_596_2048_1153.png" />
+      <file href="story_content/video_6YknK6AHPJd_5_48_300x440.mp4" />
+      <file href="mobile/poster_61bjHd5DjYZ_video_6YknK6AHPJd_5_48_300x440.jpg" />
+      <file href="story_content/video_5nsGrAsGNq5_5_48_300x440.mp4" />
+      <file href="mobile/poster_6KHU6FbwpWl_video_5nsGrAsGNq5_5_48_300x440.jpg" />
+      <file href="mobile/5XKTlXtZhgx.png" />
+      <file href="mobile/6FiMFUO4fo7.png" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5unUDexSaGf.js" />
+      <file href="html5/data/js/66gK2WfbsXm.js" />
+      <file href="html5/data/js/6ETD4OIpoYj.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
